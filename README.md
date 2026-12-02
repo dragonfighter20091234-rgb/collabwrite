@@ -88,4 +88,3 @@ The frontend can be deployed to Vercel. The WebSocket and history service must r
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
