@@ -72,6 +72,8 @@ The automated suite covers document ID validation and revision payload validatio
 
 The frontend can be deployed to Vercel. The WebSocket and history service must run on a Node host that supports long-lived WebSocket connections, such as Render or Railway. Attach PostgreSQL and set `DATABASE_URL`. Configure `HOST=0.0.0.0`, `APP_ORIGIN` to the exact frontend origin, `NEXT_PUBLIC_COLLAB_URL` to the secure `wss://` endpoint, and `NEXT_PUBLIC_HISTORY_URL` to the history service's HTTPS origin. The sample configuration intentionally binds local services to loopback and must not be reused unchanged in production.
 
+The public Netlify preview uses a browser-only mode: editor content, document titles, and saved revisions stay in that visitor's local storage. Its share dialog explains that real-time collaboration and share links are unavailable there; deploy the WebSocket and history services using the configuration above for multi-user collaboration.
+
 ## Known limitations
 
 - The shared room URL is an unguessable-by-default document ID, but there is no sign-in, role model, or access revocation. Anyone with the link can edit.
